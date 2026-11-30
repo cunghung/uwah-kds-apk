@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
+  "versionCode": 6,
+  "versionName": "0.6",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "廚房版：多張並排、點一下＝做好了、復原、等待分鐘數、新單叮一聲"
+  "note": "單子改成文字：字更大、更省空間；辣度不顯示，只顯示加料和熟蛋。長按卡片可看原圖"
 }
