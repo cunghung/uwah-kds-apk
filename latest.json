@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
+  "versionCode": 11,
+  "versionName": "0.11",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "不顯示的字可以連續輸入：打一個按加入（或 Enter），視窗不會關"
+  "note": "新增改字：長按讀錯的字可改成正確的字，以後自動更正；上方 ✏️ 改字 可管理"
 }
