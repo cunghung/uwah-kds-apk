@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.19",
+  "versionCode": 20,
+  "versionName": "0.20",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "照取餐時間排順序和變色：還很久灰色、15分內綠色、5分內橘色、超過紅色"
+  "note": "品項下面的選項改成一列一樣，不再擠成一整排"
 }
