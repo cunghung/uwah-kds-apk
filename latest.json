@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.17",
+  "versionCode": 18,
+  "versionName": "0.18",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "讀不到自取時用原圖再讀一次；長按卡片可看認字讀到的字"
+  "note": "卡片上方擠成一排：單號、外帶/自取、時間、合計、等幾分，字變小"
 }
