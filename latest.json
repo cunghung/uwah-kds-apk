@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
+  "versionCode": 7,
+  "versionName": "0.7",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "單子改成文字：字更大、更省空間；辣度不顯示，只顯示加料和熟蛋。長按卡片可看原圖"
+  "note": "不漏單：螢幕關掉也照收、平板開機自動收單、斷 WiFi 或 IP 變了畫面變紅警告"
 }
