@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
+  "versionCode": 17,
+  "versionName": "0.17",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "黑字品名長按也能選「不顯示」或「改字」"
+  "note": "讀不到自取時用原圖再讀一次；長按卡片可看認字讀到的字"
 }
