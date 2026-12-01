@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15",
+  "versionCode": 16,
+  "versionName": "0.16",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "App 關掉重開，做好的單也能按復原叫回來"
+  "note": "黑字品名長按也能選「不顯示」或「改字」"
 }
