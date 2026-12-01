@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
+  "versionCode": 9,
+  "versionName": "0.9",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "外送單會顯示 Uber Eats／foodpanda 和 # 平台單號"
+  "note": "新功能：不顯示的字，按上面「🚫 不顯示」或長按橘字設定"
 }
