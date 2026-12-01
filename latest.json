@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
+  "versionCode": 10,
+  "versionName": "0.10",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "新功能：不顯示的字，按上面「🚫 不顯示」或長按橘字設定"
+  "note": "不顯示的字可以連續輸入：打一個按加入（或 Enter），視窗不會關"
 }
