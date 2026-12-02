@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "0.33",
+  "versionCode": 34,
+  "versionName": "0.34",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "之後更新不會再出現安裝畫面和鍵盤，裝完自己回到廚房螢幕"
+  "note": "訂單裡的統計拿掉圖示"
 }
