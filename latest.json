@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.26",
+  "versionCode": 27,
+  "versionName": "0.27",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "套餐裡面的品項（例如魚多甜不辣）會一樣一樣列出來"
+  "note": "白單變少：標題列沒讀到也能整理；白單長按可看認字讀到的字"
 }
