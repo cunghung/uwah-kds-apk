@@ -1,6 +1,6 @@
 {
-    "versionCode":  37,
-    "versionName":  "0.37",
+    "versionCode":  38,
+    "versionName":  "0.38",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "統計改成關鍵字：品名裡有那幾個字就算，上面多一顆「統計」看全部"
+    "note":  "在「統計」裡改完一筆，會回到清單，不會整個跳出去"
 }
