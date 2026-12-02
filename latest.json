@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.34",
-  "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "訂單裡的統計拿掉圖示"
+    "versionCode":  35,
+    "versionName":  "0.35",
+    "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
+    "note":  "統計：選了香辣餅皮這類選項，可以設定原本的餅不重複算"
 }
