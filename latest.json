@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.21",
+  "versionCode": 22,
+  "versionName": "0.22",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "單號用框框起來；「還有5分」簡化成「剩5分」"
+  "note": "取餐前 10 分鐘變綠色開始做；灰色的單要消除會先問一次"
 }
