@@ -1,6 +1,6 @@
 {
-    "versionCode":  38,
-    "versionName":  "0.38",
+    "versionCode":  39,
+    "versionName":  "0.39",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "在「統計」裡改完一筆，會回到清單，不會整個跳出去"
+    "note":  "自動更新：每個新版都會重試不跳安裝畫面；不行的原因會顯示在最上面那行"
 }
