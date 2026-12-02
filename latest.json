@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.22",
+  "versionCode": 23,
+  "versionName": "0.23",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "取餐前 10 分鐘變綠色開始做；灰色的單要消除會先問一次"
+  "note": "「自取」被讀成英文字時也認得出來"
 }
