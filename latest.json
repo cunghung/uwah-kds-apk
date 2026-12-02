@@ -1,6 +1,6 @@
 {
-    "versionCode":  39,
-    "versionName":  "0.39",
+    "versionCode":  40,
+    "versionName":  "0.40",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "自動更新：每個新版都會重試不跳安裝畫面；不行的原因會顯示在最上面那行"
+    "note":  "統計：簡稱打兩次（例如 Lu Lu）＝一份算 2 個"
 }
