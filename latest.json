@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.27",
+  "versionCode": 28,
+  "versionName": "0.28",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "白單變少：標題列沒讀到也能整理；白單長按可看認字讀到的字"
+  "note": "取餐前 15 分鐘就變綠色（原本 10 分鐘）"
 }
