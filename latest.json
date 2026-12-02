@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32",
+  "versionCode": 33,
+  "versionName": "0.33",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "一個品項可以同時算進兩種統計（簡稱中間空一格）"
+  "note": "之後更新不會再出現安裝畫面和鍵盤，裝完自己回到廚房螢幕"
 }
