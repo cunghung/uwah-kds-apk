@@ -1,6 +1,6 @@
 {
-    "versionCode":  35,
-    "versionName":  "0.35",
+    "versionCode":  36,
+    "versionName":  "0.36",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "統計：選了香辣餅皮這類選項，可以設定原本的餅不重複算"
+    "note":  "統計：不重複算改成用勾的，不用打字"
 }
