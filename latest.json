@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20",
+  "versionCode": 21,
+  "versionName": "0.21",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "品項下面的選項改成一列一樣，不再擠成一整排"
+  "note": "單號用框框起來；「還有5分」簡化成「剩5分」"
 }
