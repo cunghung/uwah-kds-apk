@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "0.28",
+  "versionCode": 29,
+  "versionName": "0.29",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "取餐前 15 分鐘就變綠色（原本 10 分鐘）"
+  "note": "統計改成每張單自己算；上面多一顆鬧鐘鈕可以自己設幾分鐘前變綠"
 }
