@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "0.29",
+  "versionCode": 30,
+  "versionName": "0.30",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "統計改成每張單自己算；上面多一顆鬧鐘鈕可以自己設幾分鐘前變綠"
+  "note": "更新完打開不會再跳出螢幕鍵盤"
 }
