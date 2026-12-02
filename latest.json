@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.23",
+  "versionCode": 24,
+  "versionName": "0.24",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-  "note": "「自取」被讀成英文字時也認得出來"
+  "note": "灰色單可以選「提早做」；長按品名可設統計，數量顯示在最上面"
 }
