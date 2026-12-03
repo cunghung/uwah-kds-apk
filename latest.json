@@ -1,6 +1,6 @@
 {
-    "versionCode":  43,
-    "versionName":  "0.43",
+    "versionCode":  44,
+    "versionName":  "0.44",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "修正：改字改完的字不會再被「不顯示」裡長得像的字連帶藏掉"
+    "note":  "可設定這台是廚房或吧台；吧台多「📦 分箱／時間」"
 }
