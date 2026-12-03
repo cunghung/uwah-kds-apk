@@ -1,6 +1,6 @@
 {
-    "versionCode":  41,
-    "versionName":  "0.41",
+    "versionCode":  42,
+    "versionName":  "0.42",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "統計裡多了「☁️ 備份／還原」：設定存到 OneDrive，新平板選檔就帶過來"
+    "note":  "排單分兩區：現在要做的照順序排、新單接最後面不插隊；灰色還沒到的集中在後面"
 }
