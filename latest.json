@@ -1,6 +1,6 @@
 {
-    "versionCode":  42,
-    "versionName":  "0.42",
+    "versionCode":  43,
+    "versionName":  "0.43",
     "url":  "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk",
-    "note":  "排單分兩區：現在要做的照順序排、新單接最後面不插隊；灰色還沒到的集中在後面"
+    "note":  "修正：改字改完的字不會再被「不顯示」裡長得像的字連帶藏掉"
 }
