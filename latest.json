@@ -1,1 +1,1 @@
-{"versionCode": 59, "versionName": "0.59", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "吧台新增「傳給廚房」（預購單當天自動傳）；跟另一台要設定可以挑哪一台"}
+{"versionCode": 60, "versionName": "0.60", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "修正：吧台不會再把舊單全部傳給廚房；廚房誤收的舊單會自動清掉"}
