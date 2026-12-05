@@ -1,1 +1,1 @@
-{"versionCode": 60, "versionName": "0.60", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "修正：吧台不會再把舊單全部傳給廚房；廚房誤收的舊單會自動清掉"}
+{"versionCode": 61, "versionName": "0.61", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "點擊反應變快（單子多的時候不再整個畫面重畫）"}
