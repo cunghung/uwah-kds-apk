@@ -1,1 +1,1 @@
-{"versionCode": 89, "versionName": "0.89", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "加料「熱狗」被讀成「熟狗」時會自動改回來，統計不會少算"}
+{"versionCode": 90, "versionName": "0.90", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "選項太長印成兩列時，被切開的字（例如「熱」「狗」）會黏回去，統計不會少算"}
