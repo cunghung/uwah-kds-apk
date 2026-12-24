@@ -1,1 +1,1 @@
-{"versionCode": 91, "versionName": "0.91", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "選項太長印成兩列時，被切開的字（例如「熱」「狗」）會黏回去，統計不會少算；完整的選項不會被誤黏"}
+{"versionCode": 92, "versionName": "0.92", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "設定、選單、填數字的視窗，點到視窗外面不會再關掉（要關請按視窗裡的按鈕），不怕填到一半白填"}
