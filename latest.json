@@ -1,1 +1,1 @@
-{"versionCode": 94, "versionName": "0.94", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "出錯會自動回報給工匠：數量跟合計對不上會在單子上提醒；長按單子最下面多一顆「這張有錯」；設定多「錯誤回報」"}
+{"versionCode": 95, "versionName": "0.95", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "錯誤回報：暗號不對時先停送並提醒重新輸入（回報先存著不會丟）；名稱改成「錯誤報告收件夾」"}
