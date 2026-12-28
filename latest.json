@@ -1,1 +1,1 @@
-{"versionCode": 93, "versionName": "0.93", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "花枝丸數量不會再變成 10（Q 被讀成 0）；有套餐的單也會用合計核對數量；設定多一個「關於」"}
+{"versionCode": 94, "versionName": "0.94", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "出錯會自動回報給工匠：數量跟合計對不上會在單子上提醒；長按單子最下面多一顆「這張有錯」；設定多「錯誤回報」"}
