@@ -1,1 +1,1 @@
-{"versionCode": 96, "versionName": "0.96", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "更新檔準備搬到私人的地方：這一版會先到運費系統下載（要有暗號），不通才用舊的更新點。設定裡看得到上次從哪裡查更新；「關於」多一顆「檢查有沒有新版」"}
+{"versionCode": 97, "versionName": "0.97", "url": "https://raw.githubusercontent.com/cunghung/uwah-kds-apk/main/uwah-kds.apk", "note": "Uber 單號被讀成「Uo04」時讀得到了；日期讀成不存在的日子（像 2/30）不再算成好幾個月後"}
